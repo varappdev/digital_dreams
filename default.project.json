@@ -1,0 +1,22 @@
+{
+  "name": "digital_dreams",
+  "globIgnorePaths": ["**/wally.toml", "**/wally.lock", "**/pkg.luau", "**/__tests__", "**/jest.config.luau", "**/jest.config.lua"],
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedFirst": {
+      "First": { "$path": "src/first" }
+    },
+    "ReplicatedStorage": {
+      "Packages": { "$path": "packages/roblox" },
+      "Shared": { "$path": "src/shared" }
+    },
+    "ServerScriptService": {
+      "Server": { "$path": "src/server" }
+    },
+    "StarterPlayer": {
+      "StarterPlayerScripts": {
+        "Client": { "$path": "src/client" }
+      }
+    }
+  }
+}

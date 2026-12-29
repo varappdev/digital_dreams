@@ -1,0 +1,39 @@
+DUAL LICENSE NOTICE
+
+Unless otherwise stated (for example, via a file header, an
+SPDX-License-Identifier tag, or a subdirectory LICENSE file), this project
+is dual-licensed under your choice of either of the following licenses:
+
+1. Network File-Copyleft Public License, Version 1.0 (NFCPL-1.0)
+   See LICENSES/NFCPL-1.0.txt (or LICENSE-NFCPL)
+
+   OR
+
+2. GNU Affero General Public License, Version 3.0 or (at your option) any
+   later version (AGPL-3.0-or-later), with no additional permissions or
+   exceptions
+   See LICENSES/AGPL-3.0-or-later.txt (or LICENSE-AGPL)
+
+You may choose which license you wish to comply with when using, modifying,
+distributing, or hosting this project.
+
+Default SPDX-License-Identifier: LicenseRef-NFCPL-1.0 OR AGPL-3.0-or-later
+
+---------------------------------------------------------------------------
+ADDITIONAL LICENSES IN LICENSES/
+---------------------------------------------------------------------------
+
+Other license texts present in the LICENSES/ directory (such as
+CC-BY-SA-4.0.txt, CC0-1.0.txt, MIT.txt, and Apache-2.0.txt) apply only to
+specific files, assets, documentation, or subdirectories explicitly marked
+as being licensed under them.
+
+---------------------------------------------------------------------------
+CONTRIBUTIONS
+---------------------------------------------------------------------------
+
+Unless you explicitly state otherwise, any contribution intentionally
+submitted for inclusion in this project shall be licensed under the
+applicable license(s) of the file(s) modified, or under the project default
+dual license (NFCPL-1.0 OR AGPL-3.0-or-later, with no additional terms,
+permissions, or exceptions) for new files.

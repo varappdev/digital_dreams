@@ -1,0 +1,313 @@
+NETWORK FILE-COPYLEFT PUBLIC LICENSE (NFCPL)
+Version 1.0
+
+===========================================================================
+1. DEFINITIONS
+===========================================================================
+
+1.1. "License" means this Network File-Copyleft Public License, Version 1.0.
+
+1.2. "You" (or "Your") means an individual or legal entity exercising
+     rights under this License.
+
+1.3. "Contributor" means each individual or legal entity that creates,
+     contributes to the creation of, or owns Covered Code.
+
+1.4. "Contribution" means any Covered File, Modification, or Patch File
+     intentionally submitted, published, distributed, or Hosted by a
+     Contributor under this License.
+
+1.5. "Source Code Form" means the preferred form of the work for making
+     modifications, including human-readable Luau/Lua source files,
+     comments, configuration schemas, and any build or project metadata
+     (such as Rojo or Argon project files) required to understand and
+     rebuild the Covered Code. Minified, obfuscated, encrypted, or
+     bytecode-only forms are not Source Code Form.
+
+1.6. "Covered File" means:
+     (a) any source code file (including Script, LocalScript, ModuleScript,
+         or external .lua/.luau file) originally distributed or published
+         under this License;
+     (b) any Modification to a Covered File; and
+     (c) any Patch File as defined in Section 3.2.
+
+1.7. "Covered Code" means the aggregate of all Covered Files.
+
+1.8. "Modification" means any addition to, deletion from, or change to the
+     substance or structure of a Covered File, including refactoring,
+     splitting a Covered File into multiple files, merging a Covered File
+     into another file, or translating it into another programming language.
+
+1.9. "Larger Experience" means any game, place, universe, plugin, model,
+     package, or software application (including a Roblox Experience,
+     .rbxl/.rbxlx place file, or .rbxm/.rbxmx model) that combines Covered
+     Code with one or more Independent Files.
+
+1.10. "Independent File" means any file, script, or asset that is not a
+      Covered File and does not qualify as a Patch File under Section 3.2,
+      including proprietary 3D models, meshes, textures, images, audio,
+      animations, maps, UI layouts, data tables, and separate scripts.
+
+1.11. "Host" or "Hosting" means publishing, operating, or making a Larger
+      Experience or Covered Code accessible to third-party users or players
+      over a computer network (including publishing a Roblox Experience on
+      the Roblox platform), regardless of whether Covered Code executes on
+      the server, the client, or both.
+
+===========================================================================
+2. LICENSE GRANTS
+===========================================================================
+
+2.1. Copyright Grant.
+     Subject to the terms and conditions of this License, each Contributor
+     hereby grants You a worldwide, royalty-free, non-exclusive, perpetual
+     copyright license to use, reproduce, display, perform, modify, Host,
+     and distribute that Contributor's Covered Code, in Source Code Form or
+     executable/compiled form.
+
+2.2. Patent Grant.
+     Subject to the terms and conditions of this License, each Contributor
+     hereby grants You a worldwide, royalty-free, non-exclusive patent
+     license under any patent claims licensable by such Contributor that
+     are necessarily infringed by the use, modification, Hosting, or
+     distribution of that Contributor's Contributions alone or in
+     combination with the Covered Code as it existed at the time of
+     Contribution.
+
+2.3. Conditions.
+     The grants in Sections 2.1 and 2.2 are expressly conditioned upon Your
+     full compliance with Sections 3, 4, and 5 of this License.
+
+===========================================================================
+3. COPYLEFT SCOPE AND ANTI-CIRCUMVENTION (RUNTIME PATCHING)
+===========================================================================
+
+3.1. File-Level Copyleft.
+     All Modifications to a Covered File must be licensed under this
+     License. If You split a Covered File into new files or copy code from
+     a Covered File into another file, those resulting files become Covered
+     Files subject to this License.
+
+3.2. Patch Files (Anti-Circumvention / Monkey-Patching).
+     To prevent circumvention of Section 3.1 through runtime code
+     manipulation, any separate script or code file becomes a "Patch File"
+     (and therefore a Covered File subject to all terms of this License) if
+     it alters, overrides, intercepts, or injects behavior into the
+     internal operation of Covered Code at runtime, including by:
+     (a) modifying, replacing, or mutating metatables (e.g., via
+         setmetatable or raw table mutation) of tables, objects, classes,
+         or modules created or returned by Covered Code, except where
+         explicitly invited by a documented public API of the Covered Code;
+     (b) overwriting, replacing, hooking, or mutating functions, methods,
+         fields, or internal state tables exported by or owned by Covered
+         Code (including entries in _G, shared, or returned module tables);
+     (c) using environment, reflection, or debugging facilities (such as
+         getfenv, setfenv, debug library manipulation, runtime
+         Script.Source edits, or bytecode manipulation) to alter the
+         execution of Covered Code or to mutate or extract private internal
+         state (such as upvalues or local variables) in order to bypass
+         Covered Code's public interfaces or alter its behavior;
+     (d) intercepting, proxying, spoofing, or hijacking internal
+         communication instances (such as internal RemoteEvent,
+         RemoteFunction, BindableEvent, or BindableFunction objects) used
+         for communication between Covered Files in order to change their
+         behavior; or
+     (e) shadowing, substituting, or wrapping a Covered File in the module
+         resolution hierarchy so that other Covered Files load or call Your
+         modified behavior instead of the original Covered File.
+
+3.3. Safe Harbor (Permitted Interactions).
+     A separate script is NOT a Patch File merely because it interacts with
+     Covered Code in any of the following normal ways:
+     (a) calling public functions or reading public properties exported by
+         Covered Code;
+     (b) passing configuration tables, data, or callback functions into
+         parameters or documented extension hooks/plugins provided by
+         Covered Code;
+     (c) connecting listeners to public events or signals exposed by
+         Covered Code for external consumption;
+     (d) wrapping calls to Covered Code purely for use by Your own
+         Independent Files, without mutating Covered Code or altering how
+         Covered Files interact with one another; or
+     (e) performing read-only error logging, crash reporting, stack-trace
+         collection (such as via debug.traceback or debug.info), or
+         performance profiling (such as via debug.profilebegin and
+         debug.profileend), provided such tooling does not mutate Covered
+         Code, extract private internal state to alter behavior, or
+         interfere with Covered Code's execution.
+
+===========================================================================
+4. LARGER EXPERIENCES AND PROPRIETARY ASSETS
+===========================================================================
+
+4.1. Separation of Independent Files.
+     You may create, distribute, and Host a Larger Experience that combines
+     Covered Code with Independent Files. You may license Your Independent
+     Files under any terms You choose (including proprietary, all-rights-
+     reserved terms), and You have no obligation under this License to
+     disclose the source code or asset files of Independent Files.
+
+4.2. No Restriction on Covered Code.
+     The terms governing Your Larger Experience or Independent Files must
+     not restrict or interfere with any recipient's rights under this
+     License with respect to the Covered Code. You may not claim
+     exclusivity over Covered Code or apply terms that prohibit recipients
+     from copying, modifying, or redistributing the Covered Code under this
+     License.
+
+===========================================================================
+5. DISTRIBUTION AND NETWORK HOSTING OBLIGATIONS
+===========================================================================
+
+5.1. Distribution of Covered Files.
+     If You distribute Covered Code (whether standalone or inside a place,
+     model, or package file), You must:
+     (a) provide all Covered Files in Source Code Form under this License;
+     (b) retain all copyright, patent, trademark, and license notices
+         present in the Covered Files; and
+     (c) include a complete copy of this License with the distribution.
+
+5.2. Network Hosting Obligation (Hosted Experiences).
+     (a) Unmodified Hosting. If You Host a Larger Experience or Covered
+         Code strictly unmodified and with no Patch Files, You have no
+         obligation under this Section 5.2 to display an in-game notice,
+         Experience description attribution, or link to Source Code Form.
+         (Sections 4.2 and 5.1 still apply if You distribute Covered Code.)
+     (b) Modified or Patched Hosting. If You Host a Larger Experience or
+         Covered Code that executes any Modification to a Covered File or
+         any Patch File—whether running on the server, the client, or
+         both—You must:
+         (i)  make the complete, up-to-date Source Code Form of all Covered
+              Files (including all Modifications and Patch Files) available
+              at no charge, either publicly via a standard network location
+              (such as a public Git repository) for as long as You Host the
+              Experience, or by providing it within fourteen (14) days of
+              any written request from a user or player; and
+         (ii) inform users or players that the Experience uses modified
+              Covered Code licensed under this License and how to obtain or
+              request its Source Code Form, using a method that complies
+              with the hosting platform's Terms of Use and Community
+              Standards. Nothing in this License requires displaying an
+              offsite URL inside an Experience or on any platform surface
+              where offsite links are prohibited. You may satisfy this
+              notice requirement by:
+              (1) displaying a plain-text attribution notice (without
+                  prohibited offsite URLs) in the Experience's description,
+                  an in-game credits or license screen, or an associated
+                  community/group page, while hosting the source link on a
+                  platform-permitted location (such as an approved Social
+                  Link, a Roblox DevForum Bulletin Board post, or an
+                  off-platform developer page) or fulfilling written
+                  requests under Section 5.2(b)(i); or
+              (2) where permitted by the hosting platform, displaying a
+                  direct link to the public Source Code Form repository in
+                  the Experience's description or an in-game credits or
+                  license menu.
+              If You rely on fulfilling written requests under Section
+              5.2(b)(i) rather than hosting a publicly accessible source
+              repository, the notice under this Section 5.2(b)(ii) must
+              identify an active, working, platform-compliant method for
+              users or players to submit such a request (for example, a
+              monitored community/group channel, an open DevForum profile
+              or thread, or a contact channel listed on an approved Social
+              Link or developer page), and You must keep that contact
+              method operational for as long as You Host the Experience.
+
+5.3. No Technical Obstruction.
+     You must not intentionally obfuscate, minify without providing the
+     corresponding unminified source, or impose paywalls, login barriers
+     unrelated to standard code hosting, or artificial delays on access to
+     the Source Code Form required under Section 5.2.
+
+===========================================================================
+6. TERMINATION AND CURE
+===========================================================================
+
+6.1. Automatic Termination on Breach.
+     The rights granted to You under this License terminate automatically
+     if You fail to comply with any of its terms.
+
+6.2. Cure Period.
+     If You cure Your breach within thirty (30) days after becoming aware
+     of it (or after receiving written notice from a Contributor), Your
+     rights under this License are reinstated provisionally, and
+     permanently if the Contributor does not notify You of further
+     objections within sixty (60) days of cure. This cure right applies
+     only to Your first breach of this License with respect to a given
+     Contributor unless the Contributor expressly agrees otherwise.
+
+6.3. Patent Litigation Termination.
+     If You initiate patent litigation (including a cross-claim or
+     counterclaim) against any entity alleging that Covered Code directly
+     or contributorily infringes a patent, any patent licenses granted to
+     You under this License terminate as of the date such litigation is
+     filed.
+
+===========================================================================
+7. DISCLAIMER OF WARRANTY AND LIMITATION OF LIABILITY
+===========================================================================
+
+7.1. Disclaimer of Warranty.
+     COVERED CODE IS PROVIDED UNDER THIS LICENSE ON AN "AS IS" BASIS,
+     WITHOUT WARRANTY OF ANY KIND, EITHER EXPRESSED, IMPLIED, OR STATUTORY,
+     INCLUDING, WITHOUT LIMITATION, WARRANTIES THAT THE COVERED CODE IS
+     FREE OF DEFECTS, MERCHANTABLE, FIT FOR A PARTICULAR PURPOSE, OR
+     NON-INFRINGING. THE ENTIRE RISK AS TO THE QUALITY AND PERFORMANCE OF
+     THE COVERED CODE IS WITH YOU.
+
+7.2. Limitation of Liability.
+     UNDER NO CIRCUMSTANCES AND UNDER NO LEGAL THEORY, WHETHER TORT
+     (INCLUDING NEGLIGENCE), CONTRACT, OR OTHERWISE, SHALL ANY CONTRIBUTOR,
+     OR ANYONE WHO DISTRIBUTES OR HOSTS COVERED CODE AS PERMITTED ABOVE, BE
+     LIABLE TO YOU FOR ANY DIRECT, INDIRECT, SPECIAL, INCIDENTAL, OR
+     CONSEQUENTIAL DAMAGES OF ANY CHARACTER, INCLUDING LOST PROFITS, LOSS
+     OF GOODWILL, WORK STOPPAGE, OR PLATFORM ACCOUNT ACTION, EVEN IF SUCH
+     PARTY SHALL HAVE BEEN INFORMED OF THE POSSIBILITY OF SUCH DAMAGES.
+
+===========================================================================
+8. MISCELLANEOUS
+===========================================================================
+
+8.1. Platform Terms.
+     Nothing in this License grants any rights in the Roblox platform,
+     engine, or trademarks, nor does this License require or excuse
+     non-compliance with applicable platform Terms of Use or Community
+     Standards.
+
+8.2. Severability.
+     If any provision of this License is held to be invalid or
+     unenforceable, the remaining provisions shall remain in full force and
+     effect, and the invalid provision shall be reformed to the minimum
+     extent necessary to make it valid and enforceable.
+
+8.3. License Version and Integrity.
+     This License is Version 1.0. Verbatim copies of this License document
+     may be copied and distributed freely. You may create a modified
+     version of this License for Your own projects provided You remove the
+     names "Network File-Copyleft Public License" and "NFCPL" so that the
+     modified license is not confused with this License.
+
+===========================================================================
+APPENDIX: HOW TO APPLY THIS LICENSE TO YOUR PROJECT
+===========================================================================
+
+1. Include a copy of this License in a LICENSE file at the root of your
+   repository.
+
+2. Add the following header to the top of every Covered File (.lua/.luau):
+
+   -- This file is part of <Project Name>.
+   -- Licensed under the Network File-Copyleft Public License (NFCPL) v1.0.
+   -- You may obtain a copy of the License in the project LICENSE file.
+
+3. If you Host a Roblox Experience using modified Covered Code or Patch
+   Files, include a platform-compliant plain-text notice (without
+   prohibited offsite URLs) in your Experience description or in-game
+   credits menu, for example:
+
+   "This experience uses modified <Project Name> code licensed under the
+    NFCPL v1.0. Source code is available via our developer page / DevForum
+    bulletin / upon written request."
+
+   (No in-game or description notice is required if you Host Covered Code
+   strictly unmodified with no Patch Files.)

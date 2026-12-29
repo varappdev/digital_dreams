@@ -1,0 +1,27 @@
+# Manifest for this project. See https://emberpm.dev/docs
+# Add dependencies with `embr add <scope/name>`, then run `embr install`.
+
+[target]
+environment = "roblox"
+
+[dependencies]
+react = { name = "roblox/react", version = "^", index = "wally" }
+janitor = { name = "howmanysmall/janitor", version = "^", index = "wally" }
+react-roblox = { name = "roblox/react-roblox", version = "^", index = "wally" }
+
+[tools]
+darklua = "seaofvoices/darklua@0.19.0"
+rojo = "rojo-rbx/rojo@7.8.1"
+
+[indices]
+wally = "https://github.com/UpliftGames/wally-index"
+
+[studio]
+sync = "rojo"
+file = "e.rbxl"
+
+[scripts]
+postinstall = "sh scripts/fix-ember-links.sh"
+serve = "rojo serve"
+build = "rojo build -o e.rbxl"
+sourcemap = "rojo sourcemap --include-non-scripts -o sourcemap.json"
