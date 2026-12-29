@@ -1,0 +1,2777 @@
+{
+	"className": "Model",
+	"children": [
+		{
+			"name": "Ground",
+			"className": "Part",
+			"properties": {
+				"Anchored": true,
+				"Size": [200, 4, 200],
+				"CFrame": [0, -2, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+				"Color": [0.259, 0.408, 0.243],
+				"Material": "Grass",
+				"TopSurface": "Smooth",
+				"BottomSurface": "Smooth"
+			}
+		},
+		{
+			"name": "Spawn",
+			"className": "Part",
+			"properties": {
+				"Anchored": true,
+				"Size": [4, 1, 4],
+				"CFrame": [0, 0.5, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+				"Color": [1.0, 1.0, 1.0],
+				"Material": "SmoothPlastic",
+				"TopSurface": "Smooth",
+				"BottomSurface": "Smooth",
+				"Transparency": 1,
+				"CanCollide": false,
+				"CanQuery": false,
+				"CanTouch": false
+			}
+		},
+		{
+			"name": "Path",
+			"className": "Part",
+			"properties": {
+				"Anchored": true,
+				"Size": [10, 0.2, 200],
+				"CFrame": [0, 0.1, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+				"Color": [0.471, 0.376, 0.275],
+				"Material": "Ground",
+				"TopSurface": "Smooth",
+				"BottomSurface": "Smooth"
+			}
+		},
+		{
+			"name": "Trees",
+			"className": "Folder",
+			"children": [
+				{
+					"name": "Tree",
+					"className": "Model",
+					"children": [
+						{
+							"name": "Trunk",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [2, 10, 2],
+								"CFrame": [-32, 5.0, -15, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.361, 0.251, 0.2],
+								"Material": "Wood",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Leaves",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [9, 8, 9],
+								"CFrame": [-32, 12, -15, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.188, 0.361, 0.227],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Top",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [5, 5, 5],
+								"CFrame": [-32, 18.5, -15, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.227, 0.424, 0.267],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						}
+					]
+				},
+				{
+					"name": "Tree",
+					"className": "Model",
+					"children": [
+						{
+							"name": "Trunk",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [2, 13, 2],
+								"CFrame": [92, 6.5, 9, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.361, 0.251, 0.2],
+								"Material": "Wood",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Leaves",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [9, 8, 9],
+								"CFrame": [92, 15, 9, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.188, 0.361, 0.227],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Top",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [5, 5, 5],
+								"CFrame": [92, 21.5, 9, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.227, 0.424, 0.267],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						}
+					]
+				},
+				{
+					"name": "Tree",
+					"className": "Model",
+					"children": [
+						{
+							"name": "Trunk",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [2, 10, 2],
+								"CFrame": [-53, 5.0, -69, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.361, 0.251, 0.2],
+								"Material": "Wood",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Leaves",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [9, 8, 9],
+								"CFrame": [-53, 12, -69, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.188, 0.361, 0.227],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Top",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [5, 5, 5],
+								"CFrame": [-53, 18.5, -69, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.227, 0.424, 0.267],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						}
+					]
+				},
+				{
+					"name": "Tree",
+					"className": "Model",
+					"children": [
+						{
+							"name": "Trunk",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [2, 14, 2],
+								"CFrame": [-87, 7.0, 10, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.361, 0.251, 0.2],
+								"Material": "Wood",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Leaves",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [9, 8, 9],
+								"CFrame": [-87, 16, 10, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.188, 0.361, 0.227],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Top",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [5, 5, 5],
+								"CFrame": [-87, 22.5, 10, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.227, 0.424, 0.267],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						}
+					]
+				},
+				{
+					"name": "Tree",
+					"className": "Model",
+					"children": [
+						{
+							"name": "Trunk",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [2, 11, 2],
+								"CFrame": [-18, 5.5, -77, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.361, 0.251, 0.2],
+								"Material": "Wood",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Leaves",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [9, 8, 9],
+								"CFrame": [-18, 13, -77, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.188, 0.361, 0.227],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Top",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [5, 5, 5],
+								"CFrame": [-18, 19.5, -77, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.227, 0.424, 0.267],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						}
+					]
+				},
+				{
+					"name": "Tree",
+					"className": "Model",
+					"children": [
+						{
+							"name": "Trunk",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [2, 12, 2],
+								"CFrame": [41, 6.0, 45, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.361, 0.251, 0.2],
+								"Material": "Wood",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Leaves",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [9, 8, 9],
+								"CFrame": [41, 14, 45, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.188, 0.361, 0.227],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Top",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [5, 5, 5],
+								"CFrame": [41, 20.5, 45, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.227, 0.424, 0.267],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						}
+					]
+				},
+				{
+					"name": "Tree",
+					"className": "Model",
+					"children": [
+						{
+							"name": "Trunk",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [2, 16, 2],
+								"CFrame": [-22, 8.0, -48, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.361, 0.251, 0.2],
+								"Material": "Wood",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Leaves",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [9, 8, 9],
+								"CFrame": [-22, 18, -48, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.188, 0.361, 0.227],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Top",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [5, 5, 5],
+								"CFrame": [-22, 24.5, -48, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.227, 0.424, 0.267],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						}
+					]
+				},
+				{
+					"name": "Tree",
+					"className": "Model",
+					"children": [
+						{
+							"name": "Trunk",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [2, 11, 2],
+								"CFrame": [-65, 5.5, -25, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.361, 0.251, 0.2],
+								"Material": "Wood",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Leaves",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [9, 8, 9],
+								"CFrame": [-65, 13, -25, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.188, 0.361, 0.227],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Top",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [5, 5, 5],
+								"CFrame": [-65, 19.5, -25, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.227, 0.424, 0.267],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						}
+					]
+				},
+				{
+					"name": "Tree",
+					"className": "Model",
+					"children": [
+						{
+							"name": "Trunk",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [2, 16, 2],
+								"CFrame": [-86, 8.0, 72, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.361, 0.251, 0.2],
+								"Material": "Wood",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Leaves",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [9, 8, 9],
+								"CFrame": [-86, 18, 72, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.188, 0.361, 0.227],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Top",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [5, 5, 5],
+								"CFrame": [-86, 24.5, 72, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.227, 0.424, 0.267],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						}
+					]
+				},
+				{
+					"name": "Tree",
+					"className": "Model",
+					"children": [
+						{
+							"name": "Trunk",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [2, 12, 2],
+								"CFrame": [-43, 6.0, -50, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.361, 0.251, 0.2],
+								"Material": "Wood",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Leaves",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [9, 8, 9],
+								"CFrame": [-43, 14, -50, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.188, 0.361, 0.227],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Top",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [5, 5, 5],
+								"CFrame": [-43, 20.5, -50, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.227, 0.424, 0.267],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						}
+					]
+				},
+				{
+					"name": "Tree",
+					"className": "Model",
+					"children": [
+						{
+							"name": "Trunk",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [2, 16, 2],
+								"CFrame": [-18, 8.0, 68, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.361, 0.251, 0.2],
+								"Material": "Wood",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Leaves",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [9, 8, 9],
+								"CFrame": [-18, 18, 68, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.188, 0.361, 0.227],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Top",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [5, 5, 5],
+								"CFrame": [-18, 24.5, 68, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.227, 0.424, 0.267],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						}
+					]
+				},
+				{
+					"name": "Tree",
+					"className": "Model",
+					"children": [
+						{
+							"name": "Trunk",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [2, 15, 2],
+								"CFrame": [63, 7.5, -6, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.361, 0.251, 0.2],
+								"Material": "Wood",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Leaves",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [9, 8, 9],
+								"CFrame": [63, 17, -6, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.188, 0.361, 0.227],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Top",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [5, 5, 5],
+								"CFrame": [63, 23.5, -6, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.227, 0.424, 0.267],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						}
+					]
+				},
+				{
+					"name": "Tree",
+					"className": "Model",
+					"children": [
+						{
+							"name": "Trunk",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [2, 11, 2],
+								"CFrame": [7, 5.5, 37, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.361, 0.251, 0.2],
+								"Material": "Wood",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Leaves",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [9, 8, 9],
+								"CFrame": [7, 13, 37, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.188, 0.361, 0.227],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Top",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [5, 5, 5],
+								"CFrame": [7, 19.5, 37, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.227, 0.424, 0.267],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						}
+					]
+				},
+				{
+					"name": "Tree",
+					"className": "Model",
+					"children": [
+						{
+							"name": "Trunk",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [2, 13, 2],
+								"CFrame": [-47, 6.5, -29, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.361, 0.251, 0.2],
+								"Material": "Wood",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Leaves",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [9, 8, 9],
+								"CFrame": [-47, 15, -29, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.188, 0.361, 0.227],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Top",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [5, 5, 5],
+								"CFrame": [-47, 21.5, -29, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.227, 0.424, 0.267],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						}
+					]
+				},
+				{
+					"name": "Tree",
+					"className": "Model",
+					"children": [
+						{
+							"name": "Trunk",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [2, 10, 2],
+								"CFrame": [48, 5.0, -16, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.361, 0.251, 0.2],
+								"Material": "Wood",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Leaves",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [9, 8, 9],
+								"CFrame": [48, 12, -16, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.188, 0.361, 0.227],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Top",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [5, 5, 5],
+								"CFrame": [48, 18.5, -16, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.227, 0.424, 0.267],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						}
+					]
+				},
+				{
+					"name": "Tree",
+					"className": "Model",
+					"children": [
+						{
+							"name": "Trunk",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [2, 15, 2],
+								"CFrame": [-18, 7.5, 54, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.361, 0.251, 0.2],
+								"Material": "Wood",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Leaves",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [9, 8, 9],
+								"CFrame": [-18, 17, 54, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.188, 0.361, 0.227],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Top",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [5, 5, 5],
+								"CFrame": [-18, 23.5, 54, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.227, 0.424, 0.267],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						}
+					]
+				},
+				{
+					"name": "Tree",
+					"className": "Model",
+					"children": [
+						{
+							"name": "Trunk",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [2, 11, 2],
+								"CFrame": [-13, 5.5, 38, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.361, 0.251, 0.2],
+								"Material": "Wood",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Leaves",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [9, 8, 9],
+								"CFrame": [-13, 13, 38, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.188, 0.361, 0.227],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Top",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [5, 5, 5],
+								"CFrame": [-13, 19.5, 38, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.227, 0.424, 0.267],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						}
+					]
+				},
+				{
+					"name": "Tree",
+					"className": "Model",
+					"children": [
+						{
+							"name": "Trunk",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [2, 14, 2],
+								"CFrame": [13, 7.0, 16, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.361, 0.251, 0.2],
+								"Material": "Wood",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Leaves",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [9, 8, 9],
+								"CFrame": [13, 16, 16, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.188, 0.361, 0.227],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Top",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [5, 5, 5],
+								"CFrame": [13, 22.5, 16, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.227, 0.424, 0.267],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						}
+					]
+				},
+				{
+					"name": "Tree",
+					"className": "Model",
+					"children": [
+						{
+							"name": "Trunk",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [2, 13, 2],
+								"CFrame": [-19, 6.5, 18, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.361, 0.251, 0.2],
+								"Material": "Wood",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Leaves",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [9, 8, 9],
+								"CFrame": [-19, 15, 18, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.188, 0.361, 0.227],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Top",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [5, 5, 5],
+								"CFrame": [-19, 21.5, 18, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.227, 0.424, 0.267],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						}
+					]
+				},
+				{
+					"name": "Tree",
+					"className": "Model",
+					"children": [
+						{
+							"name": "Trunk",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [2, 16, 2],
+								"CFrame": [-14, 8.0, -26, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.361, 0.251, 0.2],
+								"Material": "Wood",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Leaves",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [9, 8, 9],
+								"CFrame": [-14, 18, -26, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.188, 0.361, 0.227],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Top",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [5, 5, 5],
+								"CFrame": [-14, 24.5, -26, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.227, 0.424, 0.267],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						}
+					]
+				},
+				{
+					"name": "Tree",
+					"className": "Model",
+					"children": [
+						{
+							"name": "Trunk",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [2, 10, 2],
+								"CFrame": [-81, 5.0, -72, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.361, 0.251, 0.2],
+								"Material": "Wood",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Leaves",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [9, 8, 9],
+								"CFrame": [-81, 12, -72, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.188, 0.361, 0.227],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Top",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [5, 5, 5],
+								"CFrame": [-81, 18.5, -72, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.227, 0.424, 0.267],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						}
+					]
+				},
+				{
+					"name": "Tree",
+					"className": "Model",
+					"children": [
+						{
+							"name": "Trunk",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [2, 12, 2],
+								"CFrame": [26, 6.0, 68, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.361, 0.251, 0.2],
+								"Material": "Wood",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Leaves",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [9, 8, 9],
+								"CFrame": [26, 14, 68, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.188, 0.361, 0.227],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Top",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [5, 5, 5],
+								"CFrame": [26, 20.5, 68, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.227, 0.424, 0.267],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						}
+					]
+				},
+				{
+					"name": "Tree",
+					"className": "Model",
+					"children": [
+						{
+							"name": "Trunk",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [2, 15, 2],
+								"CFrame": [73, 7.5, 28, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.361, 0.251, 0.2],
+								"Material": "Wood",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Leaves",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [9, 8, 9],
+								"CFrame": [73, 17, 28, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.188, 0.361, 0.227],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Top",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [5, 5, 5],
+								"CFrame": [73, 23.5, 28, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.227, 0.424, 0.267],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						}
+					]
+				},
+				{
+					"name": "Tree",
+					"className": "Model",
+					"children": [
+						{
+							"name": "Trunk",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [2, 10, 2],
+								"CFrame": [80, 5.0, -42, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.361, 0.251, 0.2],
+								"Material": "Wood",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Leaves",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [9, 8, 9],
+								"CFrame": [80, 12, -42, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.188, 0.361, 0.227],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Top",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [5, 5, 5],
+								"CFrame": [80, 18.5, -42, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.227, 0.424, 0.267],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						}
+					]
+				},
+				{
+					"name": "Tree",
+					"className": "Model",
+					"children": [
+						{
+							"name": "Trunk",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [2, 15, 2],
+								"CFrame": [13, 7.5, -41, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.361, 0.251, 0.2],
+								"Material": "Wood",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Leaves",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [9, 8, 9],
+								"CFrame": [13, 17, -41, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.188, 0.361, 0.227],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Top",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [5, 5, 5],
+								"CFrame": [13, 23.5, -41, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.227, 0.424, 0.267],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						}
+					]
+				},
+				{
+					"name": "Tree",
+					"className": "Model",
+					"children": [
+						{
+							"name": "Trunk",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [2, 11, 2],
+								"CFrame": [70, 5.5, 50, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.361, 0.251, 0.2],
+								"Material": "Wood",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Leaves",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [9, 8, 9],
+								"CFrame": [70, 13, 50, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.188, 0.361, 0.227],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Top",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [5, 5, 5],
+								"CFrame": [70, 19.5, 50, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.227, 0.424, 0.267],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						}
+					]
+				},
+				{
+					"name": "Tree",
+					"className": "Model",
+					"children": [
+						{
+							"name": "Trunk",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [2, 11, 2],
+								"CFrame": [-77, 5.5, 89, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.361, 0.251, 0.2],
+								"Material": "Wood",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Leaves",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [9, 8, 9],
+								"CFrame": [-77, 13, 89, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.188, 0.361, 0.227],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Top",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [5, 5, 5],
+								"CFrame": [-77, 19.5, 89, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.227, 0.424, 0.267],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						}
+					]
+				},
+				{
+					"name": "Tree",
+					"className": "Model",
+					"children": [
+						{
+							"name": "Trunk",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [2, 10, 2],
+								"CFrame": [65, 5.0, -32, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.361, 0.251, 0.2],
+								"Material": "Wood",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Leaves",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [9, 8, 9],
+								"CFrame": [65, 12, -32, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.188, 0.361, 0.227],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Top",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [5, 5, 5],
+								"CFrame": [65, 18.5, -32, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.227, 0.424, 0.267],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						}
+					]
+				},
+				{
+					"name": "Tree",
+					"className": "Model",
+					"children": [
+						{
+							"name": "Trunk",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [2, 12, 2],
+								"CFrame": [-8, 6.0, -47, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.361, 0.251, 0.2],
+								"Material": "Wood",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Leaves",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [9, 8, 9],
+								"CFrame": [-8, 14, -47, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.188, 0.361, 0.227],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Top",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [5, 5, 5],
+								"CFrame": [-8, 20.5, -47, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.227, 0.424, 0.267],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						}
+					]
+				},
+				{
+					"name": "Tree",
+					"className": "Model",
+					"children": [
+						{
+							"name": "Trunk",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [2, 10, 2],
+								"CFrame": [25, 5.0, -86, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.361, 0.251, 0.2],
+								"Material": "Wood",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Leaves",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [9, 8, 9],
+								"CFrame": [25, 12, -86, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.188, 0.361, 0.227],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Top",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [5, 5, 5],
+								"CFrame": [25, 18.5, -86, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.227, 0.424, 0.267],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						}
+					]
+				},
+				{
+					"name": "Tree",
+					"className": "Model",
+					"children": [
+						{
+							"name": "Trunk",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [2, 10, 2],
+								"CFrame": [80, 5.0, -9, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.361, 0.251, 0.2],
+								"Material": "Wood",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Leaves",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [9, 8, 9],
+								"CFrame": [80, 12, -9, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.188, 0.361, 0.227],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Top",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [5, 5, 5],
+								"CFrame": [80, 18.5, -9, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.227, 0.424, 0.267],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						}
+					]
+				},
+				{
+					"name": "Tree",
+					"className": "Model",
+					"children": [
+						{
+							"name": "Trunk",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [2, 16, 2],
+								"CFrame": [74, 8.0, 13, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.361, 0.251, 0.2],
+								"Material": "Wood",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Leaves",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [9, 8, 9],
+								"CFrame": [74, 18, 13, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.188, 0.361, 0.227],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Top",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [5, 5, 5],
+								"CFrame": [74, 24.5, 13, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.227, 0.424, 0.267],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						}
+					]
+				},
+				{
+					"name": "Tree",
+					"className": "Model",
+					"children": [
+						{
+							"name": "Trunk",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [2, 16, 2],
+								"CFrame": [66, 8.0, 82, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.361, 0.251, 0.2],
+								"Material": "Wood",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Leaves",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [9, 8, 9],
+								"CFrame": [66, 18, 82, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.188, 0.361, 0.227],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Top",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [5, 5, 5],
+								"CFrame": [66, 24.5, 82, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.227, 0.424, 0.267],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						}
+					]
+				},
+				{
+					"name": "Tree",
+					"className": "Model",
+					"children": [
+						{
+							"name": "Trunk",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [2, 11, 2],
+								"CFrame": [21, 5.5, -18, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.361, 0.251, 0.2],
+								"Material": "Wood",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Leaves",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [9, 8, 9],
+								"CFrame": [21, 13, -18, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.188, 0.361, 0.227],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Top",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [5, 5, 5],
+								"CFrame": [21, 19.5, -18, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.227, 0.424, 0.267],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						}
+					]
+				},
+				{
+					"name": "Tree",
+					"className": "Model",
+					"children": [
+						{
+							"name": "Trunk",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [2, 14, 2],
+								"CFrame": [-28, 7.0, 5, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.361, 0.251, 0.2],
+								"Material": "Wood",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Leaves",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [9, 8, 9],
+								"CFrame": [-28, 16, 5, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.188, 0.361, 0.227],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Top",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [5, 5, 5],
+								"CFrame": [-28, 22.5, 5, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.227, 0.424, 0.267],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						}
+					]
+				},
+				{
+					"name": "Tree",
+					"className": "Model",
+					"children": [
+						{
+							"name": "Trunk",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [2, 14, 2],
+								"CFrame": [-52, 7.0, -8, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.361, 0.251, 0.2],
+								"Material": "Wood",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Leaves",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [9, 8, 9],
+								"CFrame": [-52, 16, -8, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.188, 0.361, 0.227],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Top",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [5, 5, 5],
+								"CFrame": [-52, 22.5, -8, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.227, 0.424, 0.267],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						}
+					]
+				},
+				{
+					"name": "Tree",
+					"className": "Model",
+					"children": [
+						{
+							"name": "Trunk",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [2, 11, 2],
+								"CFrame": [-81, 5.5, 24, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.361, 0.251, 0.2],
+								"Material": "Wood",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Leaves",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [9, 8, 9],
+								"CFrame": [-81, 13, 24, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.188, 0.361, 0.227],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Top",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [5, 5, 5],
+								"CFrame": [-81, 19.5, 24, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.227, 0.424, 0.267],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						}
+					]
+				},
+				{
+					"name": "Tree",
+					"className": "Model",
+					"children": [
+						{
+							"name": "Trunk",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [2, 11, 2],
+								"CFrame": [-68, 5.5, 20, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.361, 0.251, 0.2],
+								"Material": "Wood",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Leaves",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [9, 8, 9],
+								"CFrame": [-68, 13, 20, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.188, 0.361, 0.227],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Top",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [5, 5, 5],
+								"CFrame": [-68, 19.5, 20, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.227, 0.424, 0.267],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						}
+					]
+				},
+				{
+					"name": "Tree",
+					"className": "Model",
+					"children": [
+						{
+							"name": "Trunk",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [2, 15, 2],
+								"CFrame": [-49, 7.5, 60, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.361, 0.251, 0.2],
+								"Material": "Wood",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Leaves",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [9, 8, 9],
+								"CFrame": [-49, 17, 60, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.188, 0.361, 0.227],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Top",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [5, 5, 5],
+								"CFrame": [-49, 23.5, 60, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.227, 0.424, 0.267],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						}
+					]
+				},
+				{
+					"name": "Tree",
+					"className": "Model",
+					"children": [
+						{
+							"name": "Trunk",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [2, 13, 2],
+								"CFrame": [-82, 6.5, 47, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.361, 0.251, 0.2],
+								"Material": "Wood",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Leaves",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [9, 8, 9],
+								"CFrame": [-82, 15, 47, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.188, 0.361, 0.227],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Top",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [5, 5, 5],
+								"CFrame": [-82, 21.5, 47, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.227, 0.424, 0.267],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						}
+					]
+				},
+				{
+					"name": "Tree",
+					"className": "Model",
+					"children": [
+						{
+							"name": "Trunk",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [2, 12, 2],
+								"CFrame": [-61, 6.0, 43, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.361, 0.251, 0.2],
+								"Material": "Wood",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Leaves",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [9, 8, 9],
+								"CFrame": [-61, 14, 43, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.188, 0.361, 0.227],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Top",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [5, 5, 5],
+								"CFrame": [-61, 20.5, 43, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.227, 0.424, 0.267],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						}
+					]
+				},
+				{
+					"name": "Tree",
+					"className": "Model",
+					"children": [
+						{
+							"name": "Trunk",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [2, 11, 2],
+								"CFrame": [12, 5.5, 74, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.361, 0.251, 0.2],
+								"Material": "Wood",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Leaves",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [9, 8, 9],
+								"CFrame": [12, 13, 74, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.188, 0.361, 0.227],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Top",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [5, 5, 5],
+								"CFrame": [12, 19.5, 74, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.227, 0.424, 0.267],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						}
+					]
+				},
+				{
+					"name": "Tree",
+					"className": "Model",
+					"children": [
+						{
+							"name": "Trunk",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [2, 11, 2],
+								"CFrame": [30, 5.5, -41, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.361, 0.251, 0.2],
+								"Material": "Wood",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Leaves",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [9, 8, 9],
+								"CFrame": [30, 13, -41, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.188, 0.361, 0.227],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Top",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [5, 5, 5],
+								"CFrame": [30, 19.5, -41, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.227, 0.424, 0.267],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						}
+					]
+				},
+				{
+					"name": "Tree",
+					"className": "Model",
+					"children": [
+						{
+							"name": "Trunk",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [2, 11, 2],
+								"CFrame": [-37, 5.5, 35, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.361, 0.251, 0.2],
+								"Material": "Wood",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Leaves",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [9, 8, 9],
+								"CFrame": [-37, 13, 35, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.188, 0.361, 0.227],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Top",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [5, 5, 5],
+								"CFrame": [-37, 19.5, 35, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.227, 0.424, 0.267],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						}
+					]
+				},
+				{
+					"name": "Tree",
+					"className": "Model",
+					"children": [
+						{
+							"name": "Trunk",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [2, 11, 2],
+								"CFrame": [-27, 5.5, -28, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.361, 0.251, 0.2],
+								"Material": "Wood",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Leaves",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [9, 8, 9],
+								"CFrame": [-27, 13, -28, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.188, 0.361, 0.227],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Top",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [5, 5, 5],
+								"CFrame": [-27, 19.5, -28, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.227, 0.424, 0.267],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						}
+					]
+				},
+				{
+					"name": "Tree",
+					"className": "Model",
+					"children": [
+						{
+							"name": "Trunk",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [2, 13, 2],
+								"CFrame": [7, 6.5, -69, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.361, 0.251, 0.2],
+								"Material": "Wood",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Leaves",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [9, 8, 9],
+								"CFrame": [7, 15, -69, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.188, 0.361, 0.227],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Top",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [5, 5, 5],
+								"CFrame": [7, 21.5, -69, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.227, 0.424, 0.267],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						}
+					]
+				},
+				{
+					"name": "Tree",
+					"className": "Model",
+					"children": [
+						{
+							"name": "Trunk",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [2, 15, 2],
+								"CFrame": [43, 7.5, -37, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.361, 0.251, 0.2],
+								"Material": "Wood",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Leaves",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [9, 8, 9],
+								"CFrame": [43, 17, -37, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.188, 0.361, 0.227],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Top",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [5, 5, 5],
+								"CFrame": [43, 23.5, -37, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.227, 0.424, 0.267],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						}
+					]
+				},
+				{
+					"name": "Tree",
+					"className": "Model",
+					"children": [
+						{
+							"name": "Trunk",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [2, 12, 2],
+								"CFrame": [83, 6.0, -24, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.361, 0.251, 0.2],
+								"Material": "Wood",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Leaves",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [9, 8, 9],
+								"CFrame": [83, 14, -24, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.188, 0.361, 0.227],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Top",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [5, 5, 5],
+								"CFrame": [83, 20.5, -24, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.227, 0.424, 0.267],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						}
+					]
+				},
+				{
+					"name": "Tree",
+					"className": "Model",
+					"children": [
+						{
+							"name": "Trunk",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [2, 13, 2],
+								"CFrame": [-44, 6.5, -81, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.361, 0.251, 0.2],
+								"Material": "Wood",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Leaves",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [9, 8, 9],
+								"CFrame": [-44, 15, -81, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.188, 0.361, 0.227],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Top",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [5, 5, 5],
+								"CFrame": [-44, 21.5, -81, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.227, 0.424, 0.267],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						}
+					]
+				},
+				{
+					"name": "Tree",
+					"className": "Model",
+					"children": [
+						{
+							"name": "Trunk",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [2, 16, 2],
+								"CFrame": [66, 8.0, -60, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.361, 0.251, 0.2],
+								"Material": "Wood",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Leaves",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [9, 8, 9],
+								"CFrame": [66, 18, -60, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.188, 0.361, 0.227],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Top",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [5, 5, 5],
+								"CFrame": [66, 24.5, -60, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.227, 0.424, 0.267],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						}
+					]
+				},
+				{
+					"name": "Tree",
+					"className": "Model",
+					"children": [
+						{
+							"name": "Trunk",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [2, 15, 2],
+								"CFrame": [-77, 7.5, -50, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.361, 0.251, 0.2],
+								"Material": "Wood",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Leaves",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [9, 8, 9],
+								"CFrame": [-77, 17, -50, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.188, 0.361, 0.227],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Top",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [5, 5, 5],
+								"CFrame": [-77, 23.5, -50, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.227, 0.424, 0.267],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						}
+					]
+				},
+				{
+					"name": "Tree",
+					"className": "Model",
+					"children": [
+						{
+							"name": "Trunk",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [2, 15, 2],
+								"CFrame": [53, 7.5, 28, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.361, 0.251, 0.2],
+								"Material": "Wood",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Leaves",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [9, 8, 9],
+								"CFrame": [53, 17, 28, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.188, 0.361, 0.227],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Top",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [5, 5, 5],
+								"CFrame": [53, 23.5, 28, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.227, 0.424, 0.267],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						}
+					]
+				},
+				{
+					"name": "Tree",
+					"className": "Model",
+					"children": [
+						{
+							"name": "Trunk",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [2, 11, 2],
+								"CFrame": [-37, 5.5, -92, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.361, 0.251, 0.2],
+								"Material": "Wood",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Leaves",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [9, 8, 9],
+								"CFrame": [-37, 13, -92, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.188, 0.361, 0.227],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Top",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [5, 5, 5],
+								"CFrame": [-37, 19.5, -92, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.227, 0.424, 0.267],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						}
+					]
+				},
+				{
+					"name": "Tree",
+					"className": "Model",
+					"children": [
+						{
+							"name": "Trunk",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [2, 11, 2],
+								"CFrame": [48, 5.5, -79, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.361, 0.251, 0.2],
+								"Material": "Wood",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Leaves",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [9, 8, 9],
+								"CFrame": [48, 13, -79, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.188, 0.361, 0.227],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Top",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [5, 5, 5],
+								"CFrame": [48, 19.5, -79, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.227, 0.424, 0.267],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						}
+					]
+				},
+				{
+					"name": "Tree",
+					"className": "Model",
+					"children": [
+						{
+							"name": "Trunk",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [2, 14, 2],
+								"CFrame": [-51, 7.0, 79, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.361, 0.251, 0.2],
+								"Material": "Wood",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Leaves",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [9, 8, 9],
+								"CFrame": [-51, 16, 79, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.188, 0.361, 0.227],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Top",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [5, 5, 5],
+								"CFrame": [-51, 22.5, 79, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.227, 0.424, 0.267],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						}
+					]
+				},
+				{
+					"name": "Tree",
+					"className": "Model",
+					"children": [
+						{
+							"name": "Trunk",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [2, 13, 2],
+								"CFrame": [28, 6.5, 42, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.361, 0.251, 0.2],
+								"Material": "Wood",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Leaves",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [9, 8, 9],
+								"CFrame": [28, 15, 42, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.188, 0.361, 0.227],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Top",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [5, 5, 5],
+								"CFrame": [28, 21.5, 42, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.227, 0.424, 0.267],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						}
+					]
+				},
+				{
+					"name": "Tree",
+					"className": "Model",
+					"children": [
+						{
+							"name": "Trunk",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [2, 12, 2],
+								"CFrame": [-57, 6.0, -82, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.361, 0.251, 0.2],
+								"Material": "Wood",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Leaves",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [9, 8, 9],
+								"CFrame": [-57, 14, -82, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.188, 0.361, 0.227],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Top",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [5, 5, 5],
+								"CFrame": [-57, 20.5, -82, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.227, 0.424, 0.267],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						}
+					]
+				},
+				{
+					"name": "Tree",
+					"className": "Model",
+					"children": [
+						{
+							"name": "Trunk",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [2, 16, 2],
+								"CFrame": [-90, 8.0, -16, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.361, 0.251, 0.2],
+								"Material": "Wood",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Leaves",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [9, 8, 9],
+								"CFrame": [-90, 18, -16, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.188, 0.361, 0.227],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Top",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [5, 5, 5],
+								"CFrame": [-90, 24.5, -16, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.227, 0.424, 0.267],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						}
+					]
+				},
+				{
+					"name": "Tree",
+					"className": "Model",
+					"children": [
+						{
+							"name": "Trunk",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [2, 11, 2],
+								"CFrame": [24, 5.5, 5, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.361, 0.251, 0.2],
+								"Material": "Wood",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Leaves",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [9, 8, 9],
+								"CFrame": [24, 13, 5, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.188, 0.361, 0.227],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Top",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [5, 5, 5],
+								"CFrame": [24, 19.5, 5, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.227, 0.424, 0.267],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						}
+					]
+				},
+				{
+					"name": "Tree",
+					"className": "Model",
+					"children": [
+						{
+							"name": "Trunk",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [2, 13, 2],
+								"CFrame": [39, 6.5, 19, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.361, 0.251, 0.2],
+								"Material": "Wood",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Leaves",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [9, 8, 9],
+								"CFrame": [39, 15, 19, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.188, 0.361, 0.227],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Top",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [5, 5, 5],
+								"CFrame": [39, 21.5, 19, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.227, 0.424, 0.267],
+								"Material": "Grass",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "Doors",
+			"className": "Folder",
+			"children": [
+				{
+					"name": "Door",
+					"className": "Part",
+					"attributes": {
+						"Destination": "Neighbourhood"
+					},
+					"properties": {
+						"Anchored": true,
+						"CanCollide": false,
+						"Size": [8, 10, 1],
+						"CFrame": [0, 5, -40, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+						"Color": [0.588, 0.471, 1.0],
+						"Material": "Neon",
+						"TopSurface": "Smooth",
+						"BottomSurface": "Smooth"
+					}
+				}
+			]
+		}
+	]
+}

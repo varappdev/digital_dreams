@@ -11,6 +11,7 @@ A Roblox game written in Luau. The files here are the source of truth, and Rojo 
 | `src/first` | `ReplicatedFirst.First` | Client code that runs before the game has replicated |
 | `src/client` | `StarterPlayerScripts.Client` | All other client code |
 | `src/server` | `ServerScriptService.Server` | Server code |
+| `src/maps` | `ServerStorage.Maps` | One Model per world, with an invisible `Spawn` part marking where players arrive |
 | `src/shared` | `ReplicatedStorage.Shared` | Modules and remotes used by both sides |
 | `packages/roblox` | `ReplicatedStorage.Packages` | Installed dependencies |
 
@@ -31,6 +32,11 @@ If a newly mapped service in `default.project.json` doesn't appear in Studio, di
 
 ## Conventions
 
-- Build UI with React (`Packages.react` and `Packages["react-roblox"]`). The loading screen uses plain instances because it runs before `Packages` has replicated.
-- The server sets the `Loaded` attribute on a Player once their loading screen is finished and their character is released. Wait for it before starting anything the player should see.
+- Build UI with React (`Packages.react` and `Packages["react-roblox"]`). The loading screen uses plain instances because it runs before `Packages` has replicated. Keep `Packages` out of ReplicatedFirst, where it would delay the start of the game.
+- The loading screen and main menu share one background (`src/first/Background.luau`) and one set of colours (`src/first/Theme.luau`).
+- Move a player to another world with `Worlds.travel(player, name)` on the server. Each client holds only its own current world, built at the origin; the server's Workspace holds none, so server code can't raycast or touch map parts.
+- The server sets the `World` attribute on a Player to the name of the world they are in. It is nil in the main menu and during travel, when their character is held at the origin.
+- Players see each other only when they are in the same world. `isVisible` in `src/client/PlayerVisibility.client.luau` decides this, so exceptions go there. Keep every world at the origin rather than spreading them out, because rendering breaks up far from it.
+- Put a world's own code in a `Start` ModuleScript directly inside its map, never in a Script or LocalScript, which would run while the map is still arriving. It returns `function(map)`, called on the client once the transition screen has cleared, which may return a cleanup function for when the player leaves.
+- A part in a map's `Doors` folder takes players who touch it to the world in its `Destination` attribute.
 - New files fall under the project's default dual licence. Mark a file that uses another licence from `LICENSES/` with an `SPDX-License-Identifier` header.

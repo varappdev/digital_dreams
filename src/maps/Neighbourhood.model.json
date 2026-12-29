@@ -1,0 +1,819 @@
+{
+	"className": "Model",
+	"children": [
+		{
+			"name": "Ground",
+			"className": "Part",
+			"properties": {
+				"Anchored": true,
+				"Size": [200, 4, 200],
+				"CFrame": [0, -2, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+				"Color": [0.384, 0.502, 0.329],
+				"Material": "Grass",
+				"TopSurface": "Smooth",
+				"BottomSurface": "Smooth"
+			}
+		},
+		{
+			"name": "Spawn",
+			"className": "Part",
+			"properties": {
+				"Anchored": true,
+				"Size": [4, 1, 4],
+				"CFrame": [0, 0.5, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+				"Color": [1.0, 1.0, 1.0],
+				"Material": "SmoothPlastic",
+				"TopSurface": "Smooth",
+				"BottomSurface": "Smooth",
+				"Transparency": 1,
+				"CanCollide": false,
+				"CanQuery": false,
+				"CanTouch": false
+			}
+		},
+		{
+			"name": "Road",
+			"className": "Part",
+			"properties": {
+				"Anchored": true,
+				"Size": [200, 0.2, 24],
+				"CFrame": [0, 0.1, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+				"Color": [0.243, 0.243, 0.267],
+				"Material": "Asphalt",
+				"TopSurface": "Smooth",
+				"BottomSurface": "Smooth"
+			}
+		},
+		{
+			"name": "Pavement",
+			"className": "Part",
+			"properties": {
+				"Anchored": true,
+				"Size": [200, 0.6, 8],
+				"CFrame": [0, 0.3, -16, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+				"Color": [0.627, 0.627, 0.627],
+				"Material": "Concrete",
+				"TopSurface": "Smooth",
+				"BottomSurface": "Smooth"
+			}
+		},
+		{
+			"name": "Pavement",
+			"className": "Part",
+			"properties": {
+				"Anchored": true,
+				"Size": [200, 0.6, 8],
+				"CFrame": [0, 0.3, 16, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+				"Color": [0.627, 0.627, 0.627],
+				"Material": "Concrete",
+				"TopSurface": "Smooth",
+				"BottomSurface": "Smooth"
+			}
+		},
+		{
+			"name": "Path",
+			"className": "Part",
+			"properties": {
+				"Anchored": true,
+				"Size": [4, 0.2, 16],
+				"CFrame": [-60, 0.1, -28, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+				"Color": [0.627, 0.627, 0.627],
+				"Material": "Concrete",
+				"TopSurface": "Smooth",
+				"BottomSurface": "Smooth"
+			}
+		},
+		{
+			"name": "Path",
+			"className": "Part",
+			"properties": {
+				"Anchored": true,
+				"Size": [4, 0.2, 16],
+				"CFrame": [-60, 0.1, 28, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+				"Color": [0.627, 0.627, 0.627],
+				"Material": "Concrete",
+				"TopSurface": "Smooth",
+				"BottomSurface": "Smooth"
+			}
+		},
+		{
+			"name": "Path",
+			"className": "Part",
+			"properties": {
+				"Anchored": true,
+				"Size": [4, 0.2, 16],
+				"CFrame": [0, 0.1, -28, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+				"Color": [0.627, 0.627, 0.627],
+				"Material": "Concrete",
+				"TopSurface": "Smooth",
+				"BottomSurface": "Smooth"
+			}
+		},
+		{
+			"name": "Path",
+			"className": "Part",
+			"properties": {
+				"Anchored": true,
+				"Size": [4, 0.2, 16],
+				"CFrame": [0, 0.1, 28, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+				"Color": [0.627, 0.627, 0.627],
+				"Material": "Concrete",
+				"TopSurface": "Smooth",
+				"BottomSurface": "Smooth"
+			}
+		},
+		{
+			"name": "Path",
+			"className": "Part",
+			"properties": {
+				"Anchored": true,
+				"Size": [4, 0.2, 16],
+				"CFrame": [60, 0.1, -28, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+				"Color": [0.627, 0.627, 0.627],
+				"Material": "Concrete",
+				"TopSurface": "Smooth",
+				"BottomSurface": "Smooth"
+			}
+		},
+		{
+			"name": "Path",
+			"className": "Part",
+			"properties": {
+				"Anchored": true,
+				"Size": [4, 0.2, 16],
+				"CFrame": [60, 0.1, 28, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+				"Color": [0.627, 0.627, 0.627],
+				"Material": "Concrete",
+				"TopSurface": "Smooth",
+				"BottomSurface": "Smooth"
+			}
+		},
+		{
+			"name": "Houses",
+			"className": "Folder",
+			"children": [
+				{
+					"name": "House",
+					"className": "Model",
+					"children": [
+						{
+							"name": "Walls",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [30, 14, 24],
+								"CFrame": [-60, 7, -48, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.839, 0.769, 0.667],
+								"Material": "Brick",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Door",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [4, 8, 0.4],
+								"CFrame": [-60, 4, -35.8, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.353, 0.235, 0.176],
+								"Material": "Wood",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Window",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [5, 5, 0.4],
+								"CFrame": [-69, 8, -35.8, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [1.0, 0.91, 0.627],
+								"Material": "Neon",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Window",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [5, 5, 0.4],
+								"CFrame": [-51, 8, -35.8, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [1.0, 0.91, 0.627],
+								"Material": "Neon",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Roof",
+							"className": "WedgePart",
+							"properties": {
+								"Anchored": true,
+								"Size": [32, 8, 14],
+								"CFrame": [-60, 18, -55, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.431, 0.243, 0.227],
+								"Material": "Slate",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Roof",
+							"className": "WedgePart",
+							"properties": {
+								"Anchored": true,
+								"Size": [32, 8, 14],
+								"CFrame": [-60, 18, -41, -1, 0, 0, 0, 1, 0, 0, 0, -1],
+								"Color": [0.431, 0.243, 0.227],
+								"Material": "Slate",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						}
+					]
+				},
+				{
+					"name": "House",
+					"className": "Model",
+					"children": [
+						{
+							"name": "Walls",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [30, 14, 24],
+								"CFrame": [0, 7, -48, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.667, 0.745, 0.804],
+								"Material": "Brick",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Door",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [4, 8, 0.4],
+								"CFrame": [0, 4, -35.8, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.353, 0.235, 0.176],
+								"Material": "Wood",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Window",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [5, 5, 0.4],
+								"CFrame": [-9, 8, -35.8, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [1.0, 0.91, 0.627],
+								"Material": "Neon",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Window",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [5, 5, 0.4],
+								"CFrame": [9, 8, -35.8, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [1.0, 0.91, 0.627],
+								"Material": "Neon",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Roof",
+							"className": "WedgePart",
+							"properties": {
+								"Anchored": true,
+								"Size": [32, 8, 14],
+								"CFrame": [0, 18, -55, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.431, 0.243, 0.227],
+								"Material": "Slate",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Roof",
+							"className": "WedgePart",
+							"properties": {
+								"Anchored": true,
+								"Size": [32, 8, 14],
+								"CFrame": [0, 18, -41, -1, 0, 0, 0, 1, 0, 0, 0, -1],
+								"Color": [0.431, 0.243, 0.227],
+								"Material": "Slate",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						}
+					]
+				},
+				{
+					"name": "House",
+					"className": "Model",
+					"children": [
+						{
+							"name": "Walls",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [30, 14, 24],
+								"CFrame": [60, 7, -48, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.804, 0.667, 0.667],
+								"Material": "Brick",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Door",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [4, 8, 0.4],
+								"CFrame": [60, 4, -35.8, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.353, 0.235, 0.176],
+								"Material": "Wood",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Window",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [5, 5, 0.4],
+								"CFrame": [51, 8, -35.8, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [1.0, 0.91, 0.627],
+								"Material": "Neon",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Window",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [5, 5, 0.4],
+								"CFrame": [69, 8, -35.8, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [1.0, 0.91, 0.627],
+								"Material": "Neon",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Roof",
+							"className": "WedgePart",
+							"properties": {
+								"Anchored": true,
+								"Size": [32, 8, 14],
+								"CFrame": [60, 18, -55, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.431, 0.243, 0.227],
+								"Material": "Slate",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Roof",
+							"className": "WedgePart",
+							"properties": {
+								"Anchored": true,
+								"Size": [32, 8, 14],
+								"CFrame": [60, 18, -41, -1, 0, 0, 0, 1, 0, 0, 0, -1],
+								"Color": [0.431, 0.243, 0.227],
+								"Material": "Slate",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						}
+					]
+				},
+				{
+					"name": "House",
+					"className": "Model",
+					"children": [
+						{
+							"name": "Walls",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [30, 14, 24],
+								"CFrame": [-60, 7, 48, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.745, 0.804, 0.667],
+								"Material": "Brick",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Door",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [4, 8, 0.4],
+								"CFrame": [-60, 4, 35.8, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.353, 0.235, 0.176],
+								"Material": "Wood",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Window",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [5, 5, 0.4],
+								"CFrame": [-69, 8, 35.8, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [1.0, 0.91, 0.627],
+								"Material": "Neon",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Window",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [5, 5, 0.4],
+								"CFrame": [-51, 8, 35.8, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [1.0, 0.91, 0.627],
+								"Material": "Neon",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Roof",
+							"className": "WedgePart",
+							"properties": {
+								"Anchored": true,
+								"Size": [32, 8, 14],
+								"CFrame": [-60, 18, 41, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.431, 0.243, 0.227],
+								"Material": "Slate",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Roof",
+							"className": "WedgePart",
+							"properties": {
+								"Anchored": true,
+								"Size": [32, 8, 14],
+								"CFrame": [-60, 18, 55, -1, 0, 0, 0, 1, 0, 0, 0, -1],
+								"Color": [0.431, 0.243, 0.227],
+								"Material": "Slate",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						}
+					]
+				},
+				{
+					"name": "House",
+					"className": "Model",
+					"children": [
+						{
+							"name": "Walls",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [30, 14, 24],
+								"CFrame": [0, 7, 48, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.784, 0.725, 0.824],
+								"Material": "Brick",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Door",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [4, 8, 0.4],
+								"CFrame": [0, 4, 35.8, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.353, 0.235, 0.176],
+								"Material": "Wood",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Window",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [5, 5, 0.4],
+								"CFrame": [-9, 8, 35.8, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [1.0, 0.91, 0.627],
+								"Material": "Neon",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Window",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [5, 5, 0.4],
+								"CFrame": [9, 8, 35.8, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [1.0, 0.91, 0.627],
+								"Material": "Neon",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Roof",
+							"className": "WedgePart",
+							"properties": {
+								"Anchored": true,
+								"Size": [32, 8, 14],
+								"CFrame": [0, 18, 41, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.431, 0.243, 0.227],
+								"Material": "Slate",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Roof",
+							"className": "WedgePart",
+							"properties": {
+								"Anchored": true,
+								"Size": [32, 8, 14],
+								"CFrame": [0, 18, 55, -1, 0, 0, 0, 1, 0, 0, 0, -1],
+								"Color": [0.431, 0.243, 0.227],
+								"Material": "Slate",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						}
+					]
+				},
+				{
+					"name": "House",
+					"className": "Model",
+					"children": [
+						{
+							"name": "Walls",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [30, 14, 24],
+								"CFrame": [60, 7, 48, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.882, 0.843, 0.706],
+								"Material": "Brick",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Door",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [4, 8, 0.4],
+								"CFrame": [60, 4, 35.8, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.353, 0.235, 0.176],
+								"Material": "Wood",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Window",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [5, 5, 0.4],
+								"CFrame": [51, 8, 35.8, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [1.0, 0.91, 0.627],
+								"Material": "Neon",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Window",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [5, 5, 0.4],
+								"CFrame": [69, 8, 35.8, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [1.0, 0.91, 0.627],
+								"Material": "Neon",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Roof",
+							"className": "WedgePart",
+							"properties": {
+								"Anchored": true,
+								"Size": [32, 8, 14],
+								"CFrame": [60, 18, 41, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.431, 0.243, 0.227],
+								"Material": "Slate",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Roof",
+							"className": "WedgePart",
+							"properties": {
+								"Anchored": true,
+								"Size": [32, 8, 14],
+								"CFrame": [60, 18, 55, -1, 0, 0, 0, 1, 0, 0, 0, -1],
+								"Color": [0.431, 0.243, 0.227],
+								"Material": "Slate",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "Lamps",
+			"className": "Folder",
+			"children": [
+				{
+					"name": "Lamp",
+					"className": "Model",
+					"children": [
+						{
+							"name": "Post",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [1, 14, 1],
+								"CFrame": [-30, 7, -17, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.235, 0.235, 0.259],
+								"Material": "Metal",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Light",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [2, 2, 2],
+								"CFrame": [-30, 15, -17, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [1.0, 0.91, 0.627],
+								"Material": "Neon",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						}
+					]
+				},
+				{
+					"name": "Lamp",
+					"className": "Model",
+					"children": [
+						{
+							"name": "Post",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [1, 14, 1],
+								"CFrame": [30, 7, -17, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.235, 0.235, 0.259],
+								"Material": "Metal",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Light",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [2, 2, 2],
+								"CFrame": [30, 15, -17, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [1.0, 0.91, 0.627],
+								"Material": "Neon",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						}
+					]
+				},
+				{
+					"name": "Lamp",
+					"className": "Model",
+					"children": [
+						{
+							"name": "Post",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [1, 14, 1],
+								"CFrame": [-30, 7, 17, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.235, 0.235, 0.259],
+								"Material": "Metal",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Light",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [2, 2, 2],
+								"CFrame": [-30, 15, 17, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [1.0, 0.91, 0.627],
+								"Material": "Neon",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						}
+					]
+				},
+				{
+					"name": "Lamp",
+					"className": "Model",
+					"children": [
+						{
+							"name": "Post",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [1, 14, 1],
+								"CFrame": [30, 7, 17, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [0.235, 0.235, 0.259],
+								"Material": "Metal",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						},
+						{
+							"name": "Light",
+							"className": "Part",
+							"properties": {
+								"Anchored": true,
+								"Size": [2, 2, 2],
+								"CFrame": [30, 15, 17, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+								"Color": [1.0, 0.91, 0.627],
+								"Material": "Neon",
+								"TopSurface": "Smooth",
+								"BottomSurface": "Smooth"
+							}
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "Doors",
+			"className": "Folder",
+			"children": [
+				{
+					"name": "Door",
+					"className": "Part",
+					"attributes": {
+						"Destination": "Forest"
+					},
+					"properties": {
+						"Anchored": true,
+						"CanCollide": false,
+						"Size": [1, 10, 8],
+						"CFrame": [40, 5, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+						"Color": [0.588, 0.471, 1.0],
+						"Material": "Neon",
+						"TopSurface": "Smooth",
+						"BottomSurface": "Smooth"
+					}
+				}
+			]
+		}
+	]
+}
