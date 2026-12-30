@@ -1,22 +1,17 @@
 --!strict
 -- The client's side of travelling between worlds: swaps the map behind the
--- transition screen, then starts the world once the player can see it. The
+-- travel screen, then starts the world once the player can see it. The
 -- steps are described in the server's `Worlds` module.
 
 local Players = game:GetService("Players")
+local ReplicatedFirst = game:GetService("ReplicatedFirst")
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
 
-if not game:IsLoaded() then
-	game.Loaded:Wait()
-end
+local Scene = require(ReplicatedFirst:WaitForChild("First"):WaitForChild("Scene") :: ModuleScript) :: any
 
-local TransitionScreen = require(script.Parent:WaitForChild("TransitionScreen") :: ModuleScript) :: any
-
--- Stops the screen from flashing by when a world arrives quickly.
-local MINIMUM_SECONDS = 1
-
-local travel = ReplicatedStorage.Shared.Travel :: RemoteEvent
-local doorEntered = ReplicatedStorage.Shared.DoorEntered :: RemoteEvent
+local Shared = ReplicatedStorage:WaitForChild("Shared")
+local travel = Shared:WaitForChild("Travel") :: RemoteEvent
+local doorEntered = Shared:WaitForChild("DoorEntered") :: RemoteEvent
 local player = Players.LocalPlayer
 local playerGui = player:WaitForChild("PlayerGui")
 
@@ -79,19 +74,17 @@ local function startWorld(world: Model)
 end
 
 travel.OnClientEvent:Connect(function()
-	TransitionScreen.cover()
-	local coveredAt = os.clock()
+	Scene.cover()
 	unloadWorld()
 	travel:FireServer("Covered")
 
 	local world = receiveWorld()
 	currentWorld = world
-	task.wait(MINIMUM_SECONDS - (os.clock() - coveredAt))
 	travel:FireServer("Loaded")
 	while not player:GetAttribute("World") do
 		player:GetAttributeChangedSignal("World"):Wait()
 	end
 
-	TransitionScreen.uncover()
+	Scene.uncover()
 	startWorld(world)
 end)
