@@ -1,0 +1,2 @@
+{ "name": "loading-screen-mockup", "tree": { "$className": "DataModel",
+  "ReplicatedFirst": { "Art": { "$path": "Art" }, "Mockup": { "$path": "Mockup.client.luau" } } } }
