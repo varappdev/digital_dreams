@@ -26,6 +26,7 @@ type Stage = "dark" | "room" | "lit" | "travel" | "world"
 local ROOM_SECONDS = 0.8
 -- Any faster and the monitor would flash.
 local BRIGHTEN_SECONDS = 1.6
+local PLAY_FADE_SECONDS = 0.4
 local LEAVE_MENU_SECONDS = 0.8
 local TRAVEL_FADE_SECONDS = 0.5
 
@@ -173,9 +174,9 @@ for _, object in window:GetDescendants() do
 	end
 end
 
-local play = make("TextButton", { Name = "Play", AutoButtonColor = false, FontFace = BOLD_CODE, Text = "PLAY", Visible = false }, window)
-local light = make("Frame", { Name = "Light", BackgroundColor3 = Theme.AmberLight, Size = UDim2.new(1, 0, 0, 4) }, play)
-local shade = make("Frame", { Name = "Shade", AnchorPoint = Vector2.new(0, 1), BackgroundColor3 = Theme.AmberShade, Position = UDim2.fromScale(0, 1), Size = UDim2.new(1, 0, 0, 5) }, play)
+local play = make("TextButton", { Name = "Play", AutoButtonColor = false, BackgroundTransparency = 1, FontFace = BOLD_CODE, Text = "PLAY", TextTransparency = 1, Visible = false }, window)
+local light = make("Frame", { Name = "Light", BackgroundColor3 = Theme.AmberLight, BackgroundTransparency = 1, Size = UDim2.new(1, 0, 0, 4) }, play)
+local shade = make("Frame", { Name = "Shade", AnchorPoint = Vector2.new(0, 1), BackgroundColor3 = Theme.AmberShade, BackgroundTransparency = 1, Position = UDim2.fromScale(0, 1), Size = UDim2.new(1, 0, 0, 5) }, play)
 local push = make("UIPadding", {}, play)
 local ring = make("UIStroke", { ApplyStrokeMode = Enum.ApplyStrokeMode.Border, BorderStrokePosition = Enum.BorderStrokePosition.Inner, Thickness = 4 }, play)
 play.SelectionImageObject = make("Frame", { BackgroundTransparency = 1 }) -- The ring shows selection instead.
@@ -218,6 +219,7 @@ end
 
 local function setPlayOffered(offered: boolean)
 	play.Visible = offered
+	sign.Visible = not offered
 	keys.Enabled = offered
 	hovered, pressed = false, false
 	drawPlay()
@@ -382,23 +384,24 @@ function Scene.loadPictures()
 	end
 end
 
--- Fades the room in, then switches the monitor on, unless the player has
--- already pressed Play.
+-- Fades the room in, then switches the monitor on. Yields until the monitor
+-- starts to brighten.
 function Scene.wake()
-	if stage == "dark" then
-		show("room", ROOM_SECONDS)
-		task.wait(ROOM_SECONDS)
-	end
-	if stage == "room" then
-		show("lit", BRIGHTEN_SECONDS)
-	end
+	show("room", ROOM_SECONDS)
+	task.wait(ROOM_SECONDS)
+	show("lit", BRIGHTEN_SECONDS)
 end
 
--- Swaps the loading sign for Play, however far the monitor has brightened.
+-- Fades Play in where the loading sign was. It can be pressed from the first frame.
 -- Yields for a frame, because Roblox refuses to select a button not yet drawn.
 function Scene.offerPlay(callback: () -> ())
 	onPlay = callback
 	setPlayOffered(true)
+	local info = TweenInfo.new(PLAY_FADE_SECONDS)
+	TweenService:Create(play, info, { BackgroundTransparency = 0, TextTransparency = 0 }):Play()
+	for _, edge in { light, shade } do
+		TweenService:Create(edge, info, { BackgroundTransparency = 0 }):Play()
+	end
 	RunService.PreRender:Wait()
 	task.wait()
 	updateSelection()
